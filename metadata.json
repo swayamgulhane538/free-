@@ -1,0 +1,6 @@
+{
+  "name": "Solaris Drop",
+  "description": "Open-world 3D battle royale survival game with tropical island combat, vehicles, tactical cover walls, AI squads, and persistent Cloud SQL leaderboards and loadouts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
